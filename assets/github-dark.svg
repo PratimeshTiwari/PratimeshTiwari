@@ -33,7 +33,7 @@
   <rect x="475" y="123" width="4.0" height="4" rx="2" fill="#b07219"/>
   
   <text x="645" y="36" font-size="12" fill="#8d96a0">Contributions</text>
-  <text x="972" y="36" text-anchor="end" font-size="12" fill="#3fb950">+1,047 last year</text>
+  <text x="972" y="36" text-anchor="end" font-size="12" fill="#3fb950">+1,046 last year</text>
   <line x1="679" y1="50" x2="972" y2="50" stroke="#21262d"/>
   <line x1="679" y1="118" x2="972" y2="118" stroke="#30363d"/>
   <text x="674" y="54" text-anchor="end" font-size="10" fill="#8d96a0">1,381</text>

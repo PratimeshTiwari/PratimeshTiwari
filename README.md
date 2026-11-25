@@ -26,6 +26,6 @@
 
 <p><img src="assets/toolbox-dark.svg?v=e883f1d6" alt="Toolbox: JavaScript, TypeScript, Python, Java, C++, SQL, MongoDB, Git, GitHub" width="100%"></p>
 
-<p><a href="https://leetcode.com/u/pratimeshtiwari/"><img src="assets/leetcode-dark.svg?v=ff93fe1a" alt="LeetCode: problems solved, contest rating, rating and submissions over time" width="100%"></a></p>
+<p><a href="https://leetcode.com/u/pratimeshtiwari/"><img src="assets/leetcode-dark.svg?v=1218cd6a" alt="LeetCode: problems solved, contest rating, rating and submissions over time" width="100%"></a></p>
 
 <p><a href="https://github.com/PratimeshTiwari?tab=repositories"><img src="assets/github-dark.svg?v=b0ac06f8" alt="GitHub: contributions, repos, PRs, languages and contributions over time" width="100%"></a></p>

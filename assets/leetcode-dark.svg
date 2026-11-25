@@ -28,9 +28,9 @@
   <rect x="475" y="89" width="140" height="4" rx="2" fill="#21262d"/>
   <rect x="475" y="89" width="24.9" height="4" rx="2" fill="#ffc01e"/>
   <text x="475" y="116" font-size="13" fill="#e6edf3">Hard</text>
-  <text x="615" y="116" text-anchor="end" font-size="12" fill="#8d96a0">77 / 993</text>
+  <text x="615" y="116" text-anchor="end" font-size="12" fill="#8d96a0">77 / 994</text>
   <rect x="475" y="123" width="140" height="4" rx="2" fill="#21262d"/>
-  <rect x="475" y="123" width="10.9" height="4" rx="2" fill="#ef4743"/>
+  <rect x="475" y="123" width="10.8" height="4" rx="2" fill="#ef4743"/>
   
   <text x="645" y="36" font-size="12" fill="#8d96a0">Rating</text>
   <text x="800" y="36" text-anchor="end" font-size="12" fill="#e6edf3">1856</text>
